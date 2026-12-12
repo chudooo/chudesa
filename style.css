@@ -1,4 +1,4 @@
-﻿    /* ==========================================================
+    /* ==========================================================
        ОСНОВНЫЕ НАСТРОЙКИ
        Все изображения встроены. Внешних зависимостей нет.
        ========================================================== */
@@ -1006,5 +1006,258 @@ html,body{height:100%;overflow:hidden}
     width:auto;
     margin:10px 0 4px;
     justify-self:start;
+  }
+}
+
+/* ==========================================================
+   АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ — только max-width: 760px.
+   ПК-версия выше не изменяется.
+   ========================================================== */
+@media (max-width: 760px) {
+  html, body {
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .app {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .viewport {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y pinch-zoom;
+    cursor: default;
+  }
+
+  .board {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 26px;
+    width: 100% !important;
+    max-width: none;
+    height: auto !important;
+    min-height: 100%;
+    margin: 0;
+    padding: 168px 16px 56px;
+    transform: none !important;
+    overflow: visible;
+    contain: none;
+  }
+
+  .board-heading {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    width: 100%;
+    max-width: 540px;
+    display: block;
+    margin: 0 0 6px;
+    pointer-events: none;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: .18em;
+    line-height: 1.6;
+  }
+
+  .board-heading h1 {
+    font-size: clamp(21px, 6vw, 30px);
+    line-height: 1.25;
+    letter-spacing: .03em;
+  }
+
+  .case-stamp {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 11px;
+    letter-spacing: .1em;
+    white-space: normal;
+  }
+
+  .case-threads {
+    display: none !important;
+  }
+
+  .board > .card,
+  .card {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    flex: 0 0 auto;
+    width: 100% !important;
+    max-width: 540px;
+    min-width: 0;
+    margin: 0;
+    transform: none !important;
+    padding: 26px 16px 18px;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .card h2 {
+    font-size: clamp(18px, 5vw, 23px);
+    line-height: 1.2;
+  }
+
+  .card-summary {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .card-code {
+    font-size: 9px;
+    line-height: 1.5;
+  }
+
+  .card-footer {
+    font-size: 9px;
+    line-height: 1.6;
+  }
+
+  .kind-newspaper h2 {
+    font-size: clamp(20px, 5.5vw, 27px);
+  }
+
+  .kind-newspaper .card-summary {
+    columns: 1;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .newspaper-masthead {
+    font-size: clamp(19px, 5vw, 24px);
+  }
+
+  .paper-list {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .kind-ticket h2 {
+    font-size: 16px;
+  }
+
+  .ticket-route {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .kind-photo h2 {
+    font-size: clamp(17px, 4.8vw, 21px);
+  }
+
+  .evidence-photo {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .card[data-id="key"] .art-frame {
+    width: min(180px, 70vw);
+    height: min(180px, 70vw);
+    margin: 14px auto 18px;
+  }
+
+  .day-counter {
+    position: relative;
+    left: auto;
+    top: auto;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 540px;
+    margin: 8px 0 0;
+    padding: 12px 4px 4px;
+    transform: rotate(-1deg);
+    justify-self: stretch;
+  }
+
+  .tally-row {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .lamp-light-map {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100dvh;
+    z-index: 60;
+  }
+
+  .lamp-assembly {
+    position: fixed;
+    top: 0;
+    z-index: 65;
+  }
+
+  .lamp-mount {
+    position: fixed;
+    top: 0;
+    z-index: 66;
+  }
+
+  .lamp-head {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .card-view {
+    width: calc(100vw - 20px);
+    max-width: 540px;
+    max-height: calc(100dvh - 20px);
+  }
+
+  .preview-body {
+    max-height: calc(100dvh - 20px);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .preview-body > .card {
+    padding: 28px 20px 22px;
+  }
+
+  .preview-body .card h2 {
+    font-size: clamp(22px, 6vw, 30px);
+  }
+
+  .preview-body .card .card-summary,
+  .preview-body .card .card-verdict {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .preview-close {
+    width: 40px;
+    height: 40px;
+    right: 8px;
+    top: 8px;
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 380px) {
+  .board {
+    padding-left: 12px;
+    padding-right: 12px;
+    gap: 22px;
+  }
+
+  .board > .card,
+  .card {
+    padding: 24px 13px 16px;
+  }
+
+  .card-summary {
+    font-size: 13px;
   }
 }
