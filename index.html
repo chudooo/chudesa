@@ -2,11 +2,12 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
 <meta content="#131e29" name="theme-color"/>
 <meta content="Совершенно несерьёзное расследование: некий мистер Л и Снежа. Интерактивная лампа и карточки улик." name="description"/>
 <title>Дело № 67 — Некий мистер Л</title>
-<link rel="stylesheet" href="style.css"></head>
+<link rel="stylesheet" href="style.css">
+</head>
 <body>
 <div class="app">
 <main aria-label="Детективная доска" class="viewport" id="viewport">
@@ -22,7 +23,6 @@
 <div class="case-stamp" id="caseStamp"></div>
 </header>
 <div aria-hidden="true" class="board-note" id="boardNote"></div>
-
 <div class="day-counter" aria-label="17 дней">
   <div class="tally-row" aria-hidden="true">
     <span class="tally-group"><i></i><i></i><i></i><i></i><b></b></span>
@@ -37,7 +37,7 @@
 <div aria-hidden="true" class="lamp-mount"></div>
 <div class="lamp-assembly" id="hangingLamp">
 <div aria-hidden="true" class="lamp-cord"></div>
-<button aria-label="Лампа. Потяните, чтобы раскачать. Нажмите, чтобы выключить." aria-pressed="true" class="lamp-head" id="lampHandle" title="Потяните лампу — раскачать. Нажмите — включить / выключить. Стрелки — качнуть." type="button">
+<button aria-label="Лампа. Потяните, чтобы раскачать. Нажмите, чтобы выключить." aria-pressed="true" class="lamp-head" id="lampHandle" type="button">
 <svg aria-hidden="true" viewbox="0 0 112 82">
 <path d="M50 0h12v17H50z" fill="#3e3a2f" stroke="#151511"></path>
 <path d="M45 13h22l7 12H38z" fill="#43463b" stroke="#1c211d"></path>
@@ -53,8 +53,7 @@
 </main>
 </div>
 <dialog aria-labelledby="previewTitle" class="card-view" id="dossier"><button aria-label="Закрыть карточку" class="preview-close" id="closePreview" type="button">×</button><div class="preview-body" id="previewBody"></div></dialog>
-<noscript>
-    Для интерактивной доски требуется JavaScript. Включите его в браузере.
-  </noscript>
-<script src="app.js"></script></body>
+<noscript>Для интерактивной доски требуется JavaScript. Включите его в браузере.</noscript>
+<script src="app.js"></script>
+</body>
 </html>
