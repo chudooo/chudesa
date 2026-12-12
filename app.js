@@ -1,4 +1,4 @@
-﻿"use strict";
+"use strict";
 const CASE_DATA = {
   version: 2,
   id: "mister-l-067-content-20261211",
@@ -17,7 +17,7 @@ const CASE_DATA = {
     drawing: "images/6.jpg",
     portrait: "images/7.jpg",
     closeup: "images/10.jpg",
-    snezhaClose: "images/11.jpg"
+    snezhawitness: "images/11.jpg"
   },
   evidence: [
     {
@@ -260,7 +260,7 @@ const CASE_DATA = {
       ]
     },
     {
-      id: "snezhaWitness",
+      id: "snezhawitness",
       code: "Л–10",
       kind: "photo",
       x: 920,
@@ -279,7 +279,7 @@ const CASE_DATA = {
         "Герой": "Снежа",
         "Особая примета": "Синий бант"
       },
-      tags: ["Снежа", "свидетель", "snezhaClose"],
+      tags: ["Снежа", "свидетель", "snezhawitness"],
       photo: {
         image: "snezhaClose",
         height: 230,
