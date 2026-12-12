@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#131e29" name="theme-color"/>
+<meta content="Совершенно несерьёзное расследование: некий мистер Л и Снежа. Интерактивная лампа и карточки улик." name="description"/>
+<title>Дело № 67 — Некий мистер Л</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="app">
+<main aria-label="Детективная доска" class="viewport" id="viewport">
+<span aria-live="polite" hidden="" id="status" role="status"></span>
+<section aria-labelledby="caseTitle" class="board" id="board">
+<div aria-hidden="true" class="wood-frame"><i class="wood-top"></i><i class="wood-right"></i><i class="wood-bottom"></i><i class="wood-left"></i></div>
+<header class="board-heading">
+<div>
+<div class="eyebrow" id="caseEyebrow"></div>
+<h1 id="caseTitle"></h1>
+<p aria-hidden="true" hidden="" id="caseSubtitle"></p>
+</div>
+<div class="case-stamp" id="caseStamp"></div>
+</header>
+<div aria-hidden="true" class="board-note" id="boardNote"></div>
+
+<div class="day-counter" aria-label="17 дней">
+  <div class="tally-row" aria-hidden="true">
+    <span class="tally-group"><i></i><i></i><i></i><i></i><b></b></span>
+    <span class="tally-group"><i></i><i></i><i></i><i></i><b></b></span>
+    <span class="tally-group"><i></i><i></i><i></i><i></i><b></b></span>
+    <span class="tally-group"><i></i><i></i><i></i><i></i><b></b></span>
+    <span class="tally-group tally-single"><i></i></span>
+  </div>
+</div>
+</section>
+<canvas aria-hidden="true" class="lamp-light-map" id="lampLightMap"></canvas>
+<div aria-hidden="true" class="lamp-mount"></div>
+<div class="lamp-assembly" id="hangingLamp">
+<div aria-hidden="true" class="lamp-cord"></div>
+<button aria-label="Лампа. Потяните, чтобы раскачать. Нажмите, чтобы выключить." aria-pressed="true" class="lamp-head" id="lampHandle" title="Потяните лампу — раскачать. Нажмите — включить / выключить. Стрелки — качнуть." type="button">
+<svg aria-hidden="true" viewbox="0 0 112 82">
+<path d="M50 0h12v17H50z" fill="#3e3a2f" stroke="#151511"></path>
+<path d="M45 13h22l7 12H38z" fill="#43463b" stroke="#1c211d"></path>
+<path d="M38 24h36c4 13 10 23 25 32H13c15-9 21-19 25-32z" fill="#343f34" stroke="#141c17" stroke-width="2"></path>
+<path d="M39 26h8L27 53H18c11-9 17-17 21-27z" fill="#68705a" opacity=".45"></path>
+<ellipse cx="56" cy="57" fill="#171b15" rx="45" ry="8" stroke="#8a8061"></ellipse>
+<ellipse class="lamp-emitter" cx="56" cy="59" rx="38" ry="5"></ellipse>
+<path class="lamp-bulb" d="M48 59h16c0 8-3 12-8 12s-8-4-8-12z"></path>
+<path d="M12 56h88" stroke="#a09970" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</main>
+</div>
+<dialog aria-labelledby="previewTitle" class="card-view" id="dossier"><button aria-label="Закрыть карточку" class="preview-close" id="closePreview" type="button">×</button><div class="preview-body" id="previewBody"></div></dialog>
+<noscript>
+    Для интерактивной доски требуется JavaScript. Включите его в браузере.
+  </noscript>
+<script src="app.js"></script></body>
+</html>
